@@ -1,0 +1,33 @@
+body {
+    background-color: #151937;
+    color: white;
+}
+
+.text-gradiant {
+    background: linear-gradient(to right, rgb(213, 71, 95), rgb(220, 167, 167));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.btn-trading {
+    background: linear-gradient(to right, rgb(213, 71, 95), rgb(221, 139, 194));
+    padding: 1rem 2rem;
+    border-radius: 30px;
+    color: white 
+}
+
+.list > div {
+    background-color: #8080802e;
+    border-radius: 1rem;
+    border: none;
+}
+
+.flatform__content ul li button[aria-selected="true"] {
+    border-color: rgb(228, 108, 228);
+    color: rgb(228, 108, 228);
+}
+
+.flatform__content ul li button[aria-selected="false"] {
+    border-color: white;
+    color: gray;
+}
